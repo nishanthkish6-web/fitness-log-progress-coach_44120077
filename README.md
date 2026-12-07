@@ -8,4 +8,5 @@ https://github.com/user-attachments/assets/4034b429-9539-4be9-b884-1b1b6ddd9917
 architecture diagram
 
 
-<img width="2720" height="1720" alt="fitness_log_coach_architecture" src="https://github.com/user-attachments/assets/1cd33d88-7faf-4098-aa17-4e2911f5d746" />
+<img width="1312" height="1199" alt="WhatsApp Image 2026-12-07 at 3 35 03 PM" src="https://github.com/user-attachments/assets/6213811a-e281-46de-b2fb-78c266407170" />
+
